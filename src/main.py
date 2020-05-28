@@ -111,5 +111,3 @@ def load_images(path):
 load_images("../images")
 
 
-
-
